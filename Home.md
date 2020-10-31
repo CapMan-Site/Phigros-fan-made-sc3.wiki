@@ -1,0 +1,1 @@
+# Welcome to the Phigros-fan-made-sc3 wiki!
